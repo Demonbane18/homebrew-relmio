@@ -1,8 +1,8 @@
 class Relmio < Formula
   desc "Set up a private OpenAI-compatible endpoint for self-hosted n8n"
   homepage "https://github.com/Demonbane18/relmio"
-  url "https://registry.npmjs.org/relmio/-/relmio-0.26.0.tgz"
-  sha256 "ff94398b6e3b32e4526e66961037ca6d59e7038c2a1498e7f9fb5e60ae22c553"
+  url "https://registry.npmjs.org/relmio/-/relmio-0.26.1.tgz"
+  sha256 "ec620b651158f448c2348e576757ad2c1e322a4a9fc31c49fd844ceb241afe78"
   license "Apache-2.0"
 
   depends_on "python" => :build
